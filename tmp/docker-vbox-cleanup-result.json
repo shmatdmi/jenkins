@@ -1,0 +1,694 @@
+﻿{
+    "DeletedLogCount":  170,
+    "DeletedLogBytes":  84795056,
+    "Failed":  [
+
+               ],
+    "Skipped":  [
+                    "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\.3508f376906eaa07c8a95a459d05c0ced88f0293-audit.json",
+                    "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\.c6ea44e08ab1df5018843cdaca8dd768086b9192-audit.json"
+                ],
+    "FreeSpaceChangeBytes":  119988224,
+    "DeletedLogs":  [
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.admin.exe.log",
+                            "Bytes":  40855
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.20261025-083136.136",
+                            "Bytes":  1048220
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.20261025-162955.326",
+                            "Bytes":  1048507
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.20261106-200210.173",
+                            "Bytes":  1048469
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.3",
+                            "Bytes":  1048569
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.4",
+                            "Bytes":  1048533
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.5",
+                            "Bytes":  1048461
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.6",
+                            "Bytes":  1048487
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.7",
+                            "Bytes":  1048573
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.backend.exe.log.8",
+                            "Bytes":  1048404
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.build.exe.stderr.log",
+                            "Bytes":  160488
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.build.exe.stdout.log",
+                            "Bytes":  4399
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.dev-envs.exe.stderr.log",
+                            "Bytes":  27115
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.dev-envs.exe.stdout.log",
+                            "Bytes":  27301
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log",
+                            "Bytes":  843294
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.0",
+                            "Bytes":  849907
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.1",
+                            "Bytes":  851879
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.2",
+                            "Bytes":  852236
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.3",
+                            "Bytes":  837447
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.4",
+                            "Bytes":  895375
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.5",
+                            "Bytes":  861630
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.6",
+                            "Bytes":  853637
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.7",
+                            "Bytes":  855734
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.log.8",
+                            "Bytes":  852399
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log",
+                            "Bytes":  656252
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.0",
+                            "Bytes":  1048143
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.1",
+                            "Bytes":  1047690
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.2",
+                            "Bytes":  1044652
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.3",
+                            "Bytes":  1045167
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.4",
+                            "Bytes":  1047743
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.5",
+                            "Bytes":  1045751
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.6",
+                            "Bytes":  1046737
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.7",
+                            "Bytes":  1048448
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stderr.log.8",
+                            "Bytes":  1046630
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\com.docker.extensions.exe.stdout.log",
+                            "Bytes":  10324
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\Docker Desktop Installer (238679).exe.log",
+                            "Bytes":  1780
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\docker.exe.stderr.log",
+                            "Bytes":  10242
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\docker.exe.stdout.log",
+                            "Bytes":  4399
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\electron-2026-10-24.log",
+                            "Bytes":  21562
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\electron-2026-10-25.log",
+                            "Bytes":  23896
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\electron-2026-11-06.log",
+                            "Bytes":  6736
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\electron-ui-console-2026-10-07.log",
+                            "Bytes":  0
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\electron-ui-console-2026-10-24.log",
+                            "Bytes":  0
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\electron-ui-console-2026-10-25.log",
+                            "Bytes":  0
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\electron-ui-console-2026-11-06.log",
+                            "Bytes":  0
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\httpproxy.log.20260921-022219.838",
+                            "Bytes":  1048543
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\httpproxy.log.20260925-100836.430",
+                            "Bytes":  1048517
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\httpproxy.log.20261004-143343.133",
+                            "Bytes":  1048498
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\httpproxy.log.20261024-185157.246",
+                            "Bytes":  1048521
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\monitor.log.20261025-164656.358",
+                            "Bytes":  1048445
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\monitor.log.20261025-172916.703",
+                            "Bytes":  1048503
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\monitor.log.20261106-192031.523",
+                            "Bytes":  1048482
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\monitor.log.20261106-195950.743",
+                            "Bytes":  1048525
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\monitor.log.20261106-203923.719",
+                            "Bytes":  1048495
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\monitor.log.20261106-210317.542",
+                            "Bytes":  1048529
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\host\\monitor.log.20261106-212201.216",
+                            "Bytes":  1048496
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log",
+                            "Bytes":  98519
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.0",
+                            "Bytes":  1048420
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.1",
+                            "Bytes":  1048400
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.2",
+                            "Bytes":  1048456
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.3",
+                            "Bytes":  1048556
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.4",
+                            "Bytes":  1048529
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.5",
+                            "Bytes":  1048444
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.6",
+                            "Bytes":  1048528
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.7",
+                            "Bytes":  1048429
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.log.8",
+                            "Bytes":  1048406
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\01-docker.out.log",
+                            "Bytes":  21675
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\acpid.log",
+                            "Bytes":  13500
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\acpid.out.log",
+                            "Bytes":  8040
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\artifactory.log",
+                            "Bytes":  4488
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\artifactory.out.log",
+                            "Bytes":  56455
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\binfmt.log",
+                            "Bytes":  64099
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\binfmt.out.log",
+                            "Bytes":  100920
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\container-filesystem.log",
+                            "Bytes":  35010
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\container-filesystem.out.log",
+                            "Bytes":  15258
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\containerd.log",
+                            "Bytes":  737806
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\containerd.out.log",
+                            "Bytes":  4587
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\devenv-service.log",
+                            "Bytes":  16788
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\devenv-service.out.log",
+                            "Bytes":  14340
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\diagnosticsd.log",
+                            "Bytes":  73037
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\diagnosticsd.out.log",
+                            "Bytes":  19194
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log",
+                            "Bytes":  613291
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log.0",
+                            "Bytes":  1048493
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log.1",
+                            "Bytes":  1048463
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log.2",
+                            "Bytes":  1048456
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log.3",
+                            "Bytes":  1048455
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log.4",
+                            "Bytes":  1048534
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log.5",
+                            "Bytes":  1048506
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dns.log.6",
+                            "Bytes":  1048524
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dockerd.log",
+                            "Bytes":  147368
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dockerd.log.0",
+                            "Bytes":  1048569
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dockerd.log.1",
+                            "Bytes":  1048430
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dockerd.log.2",
+                            "Bytes":  1048421
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\dockerd.out.log",
+                            "Bytes":  4488
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261025-064413.489",
+                            "Bytes":  1048494
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261025-080026.134",
+                            "Bytes":  1048517
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261025-091032.817",
+                            "Bytes":  1048419
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261025-102350.694",
+                            "Bytes":  1048394
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261025-113708.237",
+                            "Bytes":  1048522
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261025-171634.138",
+                            "Bytes":  1048366
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261106-195009.832",
+                            "Bytes":  1048565
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\init.log.20261106-211833.629",
+                            "Bytes":  1048387
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\memlogd.log",
+                            "Bytes":  7888
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\nfs-common.log",
+                            "Bytes":  8505
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\nfs-common.out.log",
+                            "Bytes":  14623
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\oom-tracer.log",
+                            "Bytes":  29496
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\oom-tracer.out.log",
+                            "Bytes":  4587
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\otel-collector.log",
+                            "Bytes":  138013
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\otel-collector.out.log",
+                            "Bytes":  4719
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\rpcbind.log",
+                            "Bytes":  4356
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\rpcbind.out.log",
+                            "Bytes":  12628
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\sntpc.log",
+                            "Bytes":  146551
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\sntpc.log.0",
+                            "Bytes":  1048559
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\sntpc.out.log",
+                            "Bytes":  4422
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\socks.log",
+                            "Bytes":  20760
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\socks.out.log",
+                            "Bytes":  8040
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\trim-after-delete.log",
+                            "Bytes":  86115
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\trim-after-delete.out.log",
+                            "Bytes":  4818
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\volume-contents.log",
+                            "Bytes":  372756
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\volume-contents.out.log",
+                            "Bytes":  14493
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\vpnkit-forwarder.log",
+                            "Bytes":  88686
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log\\vm\\vpnkit-forwarder.out.log",
+                            "Bytes":  4785
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\debug.log",
+                            "Bytes":  457
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\install-log.0.txt",
+                            "Bytes":  907
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\install-log.1.txt",
+                            "Bytes":  1050
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\install-log.2.txt",
+                            "Bytes":  1669
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\install-log.txt",
+                            "Bytes":  1640
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log.13.txt",
+                            "Bytes":  298981
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log.14.txt",
+                            "Bytes":  892813
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log.15.txt",
+                            "Bytes":  310763
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log.16.txt",
+                            "Bytes":  306564
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log.17.txt",
+                            "Bytes":  247546
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\AppData\\Local\\Docker\\log.txt",
+                            "Bytes":  302096
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter #2-Dhcpd.leases",
+                            "Bytes":  238
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter #2-Dhcpd.log",
+                            "Bytes":  18190
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter-Dhcpd.log",
+                            "Bytes":  1584
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter-Dhcpd.log.1",
+                            "Bytes":  1583
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter-Dhcpd.log.2",
+                            "Bytes":  1582
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\NatNetwork-Dhcpd.leases",
+                            "Bytes":  234
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\NatNetwork-Dhcpd.leases-prev",
+                            "Bytes":  234
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\NatNetwork-Dhcpd.log",
+                            "Bytes":  341952
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\NatNetwork.log",
+                            "Bytes":  1147
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.leases",
+                            "Bytes":  1229
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.leases-prev",
+                            "Bytes":  1229
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.log",
+                            "Bytes":  2012847
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.log.1",
+                            "Bytes":  4641445
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.log.2",
+                            "Bytes":  2368
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.log.3",
+                            "Bytes":  969275
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.log.4",
+                            "Bytes":  1155164
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test-Dhcpd.log.5",
+                            "Bytes":  701144
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\Sber-test.log",
+                            "Bytes":  1138
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log",
+                            "Bytes":  1117
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.1",
+                            "Bytes":  142
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.10",
+                            "Bytes":  1344
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.2",
+                            "Bytes":  1130
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.3",
+                            "Bytes":  142
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.4",
+                            "Bytes":  1122
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.5",
+                            "Bytes":  1126
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.6",
+                            "Bytes":  140
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.7",
+                            "Bytes":  1131
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.8",
+                            "Bytes":  1118
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\selectorwindow.log.9",
+                            "Bytes":  142
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.10",
+                            "Bytes":  99233
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.3",
+                            "Bytes":  9941
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.4",
+                            "Bytes":  24603
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.5",
+                            "Bytes":  4565
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.6",
+                            "Bytes":  37036
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.7",
+                            "Bytes":  9745
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.8",
+                            "Bytes":  9099
+                        },
+                        {
+                            "Path":  "C:\\Users\\User\\.VirtualBox\\VBoxSVC.log.9",
+                            "Bytes":  53140
+                        }
+                    ]
+}
